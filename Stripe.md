@@ -31,7 +31,7 @@ Stripe има **тестова среда** (sandbox), в която нищо н
 За пакетите в „Стани партньор“ цената е фиксирана:
 
 1. **Payment Links → New**, изберете **Products or subscriptions** и добавете продукт с името на пакета и цената му (еднократно плащане, EUR).
-2. Тъй като фирмата очаква договор или фактура, включете **Require customers to provide a phone number** и **Allow business customers to provide tax IDs**.
+2. За да знаете коя фирма е платила и как да се свържете с нея, включете **Require customers to provide a phone number** и **Allow business customers to provide tax IDs**.
 3. В **After payment** оставете **Show confirmation page** с кратко съобщение, например „Благодарим! Ще се свържем с вас до два работни дни.“
 4. Поставете линка в колона „Линк за плащане“ на пакета в таб „Пакети“.
 
